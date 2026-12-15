@@ -1,9 +1,10 @@
 * {
-    margin: 0   ;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
+
 body {
     background: linear-gradient(135deg, #74ebd5, #9face6);
     min-height: 100vh;
@@ -17,7 +18,7 @@ body {
     background: #fff;
     padding: 30px;
     border-radius: 16px;
-    box-shadow: 0 8px 25px rgba(e, e, e, e.15);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
     width: 700px;
     max-width: 95%;
 }
@@ -28,7 +29,6 @@ body {
     font-size: 28px;
     color: #333;
 }
-ب
 
 .btn {
     padding: 10px 18px;
@@ -41,8 +41,8 @@ body {
     transition: 0.3s;
 }
 
-btn:hover {
-transform: scale(1.05);
+.btn:hover {
+    transform: scale(1.05);
 }
 
 .btn.primary {
@@ -57,7 +57,7 @@ transform: scale(1.05);
 
 .card-list {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(228px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
     gap: 15px;
 }
 
