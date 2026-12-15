@@ -11,7 +11,7 @@ def connectdb():
 
 def init_db():
     conn = connectdb()
-    conn.execute('''CREATE TABLE IF EXIST books (
+    conn.execute('''CREATE TABLE IF EXISTS books (
                         id INTEGER PRIMARY KEY AUTOINCREMENT,
                         judul VARCHAR(100) NOT NULL,
                         penulis VARCHAR(100) NOT NULL
